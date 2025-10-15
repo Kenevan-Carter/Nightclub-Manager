@@ -1,0 +1,11 @@
+Drink_name,Volume,Price_per_bottle,Price_per_glass,Alcohol_Percentage,Ounces_per_glass,Ounces_per_bottle
+Vodka,2000,30,3.0,40.0,2.0,26.0
+Gin,2000,30.0,3.0,40.0,2.0,26.0
+White Rum,2000,30.0,3.0,40.0,2.0,26.0
+Tequila Blanco,2000,30.0,3.0,40.0,2.0,26.0
+Whiskey,2000,30.0,11.0,40.0,2.0,26.0
+Triple Sec,2000,14.0,8.0,30.0,2.0,26.0
+Red Wine,2000,20.0,6.0,13.5,5.0,25.4
+White Wine,2000,20.0,6.0,12.5,5.0,25.4
+Prosecco,2000,20.0,6.0,11.5,5.0,25.4
+Lager Beer (Bottle),355,6.0,6.0,5.0,12.0,12.0
